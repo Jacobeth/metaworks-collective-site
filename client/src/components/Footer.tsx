@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import logoPngPath from "@assets/ChatGPT_Image_Feb_18,_2026,_11_24_17_PM_1772001655815.png";
 
 export function Footer() {
   return (
@@ -6,14 +7,13 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
         <div className="col-span-1 md:col-span-2">
           <div className="flex items-center gap-2 mb-6">
-            <div className="flex items-center justify-center w-8 h-8 rounded-sm bg-[#904a51] text-white font-display font-bold text-lg">
-              m
-            </div>
-            <div className="flex items-center justify-center w-8 h-8 rounded-sm bg-[#c49099] text-white font-display font-bold text-lg">
-              w
-            </div>
+            <img 
+              src={logoPngPath} 
+              alt="metaworks collective logo" 
+              className="w-10 h-10 object-contain brightness-0 invert" 
+            />
             <span className="ml-2 font-display text-xl font-semibold tracking-wide">
-              meta works
+              metaworks collective
             </span>
           </div>
           <p className="text-[#fbf6f4]/70 max-w-sm text-sm leading-relaxed">
@@ -53,7 +53,7 @@ export function Footer() {
       </div>
       
       <div className="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-white/10 text-xs text-[#fbf6f4]/50 flex flex-col md:flex-row items-center justify-between">
-        <p>&copy; {new Date().getFullYear()} Meta Works Consulting. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} metaworks collective. All rights reserved.</p>
         <div className="flex gap-4 mt-4 md:mt-0">
           <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
           <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

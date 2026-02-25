@@ -11,10 +11,10 @@ export default function About() {
             className="max-w-2xl"
           >
             <h1 className="text-5xl md:text-6xl font-display font-bold mb-6 text-[#624a41]">
-              About Meta Works
+              About metaworks collective
             </h1>
             <p className="text-xl text-foreground/80 leading-relaxed mb-6">
-              Meta Works was founded on a simple premise: brilliant strategy means nothing without a culture capable of executing it.
+              metaworks collective was founded on a simple premise: brilliant strategy means nothing without a culture capable of executing it.
             </p>
             <p className="text-lg text-foreground/70 leading-relaxed">
               We are a specialized consulting firm serving mid-market and enterprise organizations. Our partners bring decades of combined experience in organizational psychology, operational excellence, and executive leadership.
@@ -30,7 +30,7 @@ export default function About() {
             {/* modern office architecture staircase bright */}
             <img 
               src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=1000&fit=crop" 
-              alt="Meta works office environment" 
+              alt="metaworks collective office environment" 
               className="w-full h-full object-cover"
             />
           </motion.div>

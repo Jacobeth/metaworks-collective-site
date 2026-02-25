@@ -3,6 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
+import logoPngPath from "@assets/ChatGPT_Image_Feb_18,_2026,_11_24_17_PM_1772001655815.png";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -33,14 +34,13 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="flex items-center justify-center w-10 h-10 rounded-sm bg-primary text-primary-foreground font-display font-bold text-xl group-hover:bg-[#624a41] transition-colors duration-300">
-            m
-          </div>
-          <div className="flex items-center justify-center w-10 h-10 rounded-sm bg-secondary text-primary-foreground font-display font-bold text-xl group-hover:bg-[#904a51] transition-colors duration-300">
-            w
-          </div>
+          <img 
+            src={logoPngPath} 
+            alt="metaworks collective logo" 
+            className="w-10 h-10 object-contain"
+          />
           <span className="ml-2 font-display text-xl font-semibold text-foreground tracking-wide hidden sm:block">
-            meta works
+            metaworks collective
           </span>
         </Link>
 

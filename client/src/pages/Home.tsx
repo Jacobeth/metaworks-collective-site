@@ -187,7 +187,7 @@ export default function Home() {
       <section className="py-24 bg-white border-t border-border">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-4xl md:text-5xl font-display font-bold mb-6 text-[#624a41]">Ready to transform your organization?</h2>
-          <p className="text-xl text-foreground/70 mb-10">Let's discuss how Meta Works can accelerate your team's execution.</p>
+          <p className="text-xl text-foreground/70 mb-10">Let's discuss how metaworks collective can accelerate your team's execution.</p>
           <Link href="/contact">
             <Button className="bg-primary hover:bg-[#624a41] text-white px-10 py-7 rounded-full text-lg shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-[#624a41]/20 transition-all hover:-translate-y-1">
               Schedule a Consultation

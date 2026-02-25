@@ -10,7 +10,7 @@ export default function Services() {
         <div className="max-w-3xl mb-16">
           <h1 className="text-5xl md:text-6xl font-display font-bold mb-6 text-[#624a41]">Our Services</h1>
           <p className="text-xl text-foreground/80 leading-relaxed">
-            We offer specialized consulting services designed to bridge the gap between ambitious strategy and flawless execution.
+            We offer specialized consulting services designed to bridge the gap between ambitious strategy and flawless execution at metaworks collective.
           </p>
         </div>
 
