@@ -120,7 +120,7 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-6 mt-32">
         <div className="bg-[#624a41] rounded-[2rem] p-12 md:p-20 text-center text-white relative overflow-hidden">
           <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/40 via-transparent to-transparent"></div>
-          <h2 className="text-3xl md:text-5xl font-display font-bold mb-6 relative z-10">Not sure where to start?</h2>
+          <h2 className="text-3xl md:text-5xl font-display font-bold mb-6 relative z-10 text-white">Not sure where to start?</h2>
           <p className="text-lg text-white/80 mb-10 max-w-2xl mx-auto relative z-10">
             Every organization's challenges are unique. We offer a complimentary diagnostic call to identify your primary friction points.
           </p>
