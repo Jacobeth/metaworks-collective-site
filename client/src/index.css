@@ -6,8 +6,8 @@
 
 @layer base {
   :root {
-    --font-sans: 'Amaranth', sans-serif;
-    --font-display: 'Amaranth', sans-serif;
+    --font-sans: 'Poppins', sans-serif;
+    --font-display: 'Poppins', sans-serif;
 
     /* #fbf6f4 */
     --background: 15 33% 97%;
