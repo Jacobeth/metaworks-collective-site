@@ -76,7 +76,7 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    @apply font-medium tracking-tight text-[#624a41] dark:text-[#fbf6f4];
+    @apply font-bold tracking-tight text-[#624a41] dark:text-[#fbf6f4];
   }
 }
 
