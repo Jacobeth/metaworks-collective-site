@@ -108,7 +108,7 @@ export default function Services() {
               </ul>
               
               <Link href="/contact">
-                <Button variant="outline" className="border-primary text-primary hover:bg-[#cfa0a8] hover:border-[#cfa0a8] hover:text-white rounded-full px-8 py-6 transition-all">
+                <Button variant="outline" className="border-primary text-primary hover:bg-[#624a41] hover:border-[#624a41] hover:text-white rounded-full px-8 py-6 transition-all">
                   Discuss a System Reset
                 </Button>
               </Link>
@@ -125,7 +125,7 @@ export default function Services() {
             Every organization's challenges are unique. We offer a complimentary diagnostic call to identify your primary friction points.
           </p>
           <Link href="/contact" className="relative z-10">
-            <Button className="bg-white text-[#624a41] hover:bg-[#cfa0a8] hover:text-white rounded-full px-10 py-7 text-lg shadow-xl hover:shadow-2xl transition-all">
+            <Button className="bg-white text-[#624a41] hover:bg-[#624a41] hover:text-white rounded-full px-10 py-7 text-lg shadow-xl hover:shadow-2xl transition-all">
               Book a Diagnostic Call
             </Button>
           </Link>
