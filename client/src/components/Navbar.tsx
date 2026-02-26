@@ -4,7 +4,6 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import logoPngPath from "@assets/ChatGPT_Image_Feb_18,_2026,_11_24_17_PM_1772001655815.png";
-import socialIconsPath from "/assets/social-icons.png";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -26,6 +25,14 @@ export function Navbar() {
     { name: "Contact", href: "/contact" },
   ];
 
+  const socialIcons = [
+    { src: "/assets/fb.png", alt: "Facebook" },
+    { src: "/assets/ig.png", alt: "Instagram" },
+    { src: "/assets/yt.png", alt: "YouTube" },
+    { src: "/assets/li.png", alt: "LinkedIn" },
+    { src: "/assets/tt.png", alt: "TikTok" },
+  ];
+
   return (
     <div className="fixed top-0 left-0 right-0 z-50">
       {/* Social Icons - Slides down from behind the menu */}
@@ -36,10 +43,14 @@ export function Navbar() {
           opacity: isScrolled ? 1 : 0
         }}
         transition={{ duration: 0.5, ease: "easeOut" }}
-        className="absolute top-full left-0 right-0 py-4 flex justify-center pointer-events-none"
+        className="absolute top-full left-0 right-0 flex justify-center pointer-events-none"
       >
-        <div className="w-1/3 flex justify-around items-center pointer-events-auto bg-background/90 backdrop-blur-sm py-2 px-4 rounded-b-xl shadow-sm border-x border-b border-border/50">
-          <img src={socialIconsPath} alt="Social Media" className="h-8 object-contain" />
+        <div className="w-1/3 flex justify-around items-center pointer-events-auto bg-background/90 backdrop-blur-sm py-3 px-6 rounded-b-2xl shadow-md border-x border-b border-border/50">
+          {socialIcons.map((icon, i) => (
+            <a key={i} href="#" className="transition-transform hover:scale-110">
+              <img src={icon.src} alt={icon.alt} className="h-6 w-6 object-contain" />
+            </a>
+          ))}
         </div>
       </motion.div>
 
