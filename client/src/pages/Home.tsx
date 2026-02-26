@@ -48,7 +48,7 @@ export default function Home() {
                 </Button>
               </Link>
               <Link href="/services">
-                <Button variant="outline" className="w-full sm:w-auto bg-transparent border-[#624a41]/20 hover:border-primary hover:text-primary text-foreground px-8 py-6 rounded-full text-lg transition-all">
+                <Button variant="outline" className="w-full sm:w-auto bg-transparent border-[#624a41]/20 hover:border-[#a4a4a4] text-foreground px-8 py-6 rounded-full text-lg transition-all">
                   Explore Services
                 </Button>
               </Link>
