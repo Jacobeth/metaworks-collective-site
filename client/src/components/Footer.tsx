@@ -62,7 +62,7 @@ export function Footer() {
               <div className="flex gap-4">
                 {socialIcons.map((icon, i) => (
                   <a key={i} href="#" className="transition-transform hover:scale-110">
-                    <img src={icon.src} alt={icon.alt} className="h-8 w-8 object-contain brightness-0 invert" />
+                    <img src={icon.src} alt={icon.alt} className="h-8 w-8 object-contain" />
                   </a>
                 ))}
               </div>
