@@ -5,49 +5,19 @@ const facilitators = [
     name: "Dr. Renée Holloway",
     title: "Senior Facilitator & Organizational Psychologist",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=700&fit=crop",
-    bio: `Dr. Renée Holloway brings over two decades of experience helping organizations unlock their full potential through the science of human behavior and systems thinking. With a doctorate in Organizational Psychology from Northwestern University and a master's in Industrial Relations, Renée has spent her career at the intersection of people science and business performance.
-
-Before joining metaworks collective, Renée led organizational development initiatives at several Fortune 500 companies, where she designed and implemented culture transformation programs that produced measurable improvements in employee engagement, retention, and productivity. Her work has spanned industries including healthcare, financial services, manufacturing, and technology — giving her a rare cross-sector fluency that clients consistently describe as one of her greatest strengths.
-
-Renée is known for her ability to quickly diagnose the invisible forces that slow organizations down — the unspoken norms, misaligned incentive structures, and communication breakdowns that undermine even the most capable teams. She approaches every engagement with deep curiosity and radical candor, building trust with senior leaders and frontline employees alike.
-
-Her facilitation style blends rigorous research with real-world pragmatism. Renée doesn't rely on off-the-shelf frameworks; she tailors every workshop, retreat, and intervention to the specific context of the organization. Her sessions are challenging, energizing, and — above all — actionable.
-
-Outside of client work, Renée is a sought-after keynote speaker and has been featured in Harvard Business Review, Fast Company, and Forbes. She serves on the advisory boards of two nonprofit organizations focused on leadership development in underserved communities. When she's not in a boardroom or on a stage, you'll find her hiking the Appalachian Trail or mentoring emerging HR professionals through her private coaching practice.
-
-Renée believes that culture isn't a soft concept — it's the operating system of your organization. Fix the OS, and everything else runs better.`,
+    bio: `Dr. Renée Holloway brings over two decades of experience helping organizations unlock their potential through the science of human behavior and systems thinking. With a doctorate in Organizational Psychology from Northwestern University, she has led culture transformation programs across Fortune 500 companies spanning healthcare, finance, and technology. Renée is known for diagnosing the invisible forces that slow organizations down and tailoring every engagement to the specific context of her clients.`,
   },
   {
     name: "Marcus J. Caldwell",
     title: "Executive Coach & Leadership Strategist",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=700&fit=crop",
-    bio: `Marcus J. Caldwell is a seasoned executive coach and leadership strategist whose work centers on a deceptively simple question: what makes a leader truly effective — not just in good times, but when the stakes are highest and the pressure is relentless?
-
-With a background in both military leadership and corporate strategy, Marcus brings a distinctive perspective to the work of building high-performance organizations. After serving as an officer in the U.S. Army, he transitioned to the private sector where he held senior leadership roles at two global consulting firms before founding his own executive coaching practice. That practice was eventually acquired and merged into what is now metaworks collective.
-
-Marcus specializes in working with C-suite executives and senior leadership teams navigating significant inflection points — mergers, rapid growth, cultural crises, or leadership transitions. He is particularly skilled at helping leaders develop the self-awareness, emotional intelligence, and strategic clarity needed to lead through ambiguity. His clients describe him as direct, perceptive, and deeply committed to their growth.
-
-He holds an MBA from the Wharton School of Business and certifications in executive coaching from the International Coach Federation. He is also a certified practitioner in several psychometric and 360-degree assessment tools, which he uses to ground his coaching in objective data rather than intuition alone.
-
-Over the course of his career, Marcus has worked with leaders across four continents and coached executives at organizations ranging from early-stage startups to multinational corporations with tens of thousands of employees. He is fluent in the language of both strategy and human dynamics, and he has a gift for helping leaders see the connection between the two.
-
-Beyond his client work, Marcus is the author of a forthcoming book on leadership identity and teaches an executive education course on adaptive leadership at a top-tier business school. He is a husband, father of three, and an avid jazz musician who believes that great leadership, like great improvisation, requires both deep preparation and the courage to let go of the script.`,
+    bio: `Marcus J. Caldwell is a seasoned executive coach with a background in both military leadership and corporate strategy. After serving as a U.S. Army officer, he built a coaching practice focused on C-suite executives navigating mergers, rapid growth, and leadership transitions. Holding an MBA from Wharton and ICF coaching credentials, Marcus has worked with leaders across four continents. His clients describe him as direct, perceptive, and deeply committed to their growth.`,
   },
   {
     name: "Simone Okafor",
     title: "Change Management Lead & Culture Architect",
     image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&h=700&fit=crop",
-    bio: `Simone Okafor is a change management expert and culture architect who has dedicated her career to helping organizations build the internal capacity to adapt, evolve, and thrive — not just once, but continuously. She is a firm believer that lasting organizational change is never imposed from the outside; it is cultivated from within.
-
-Simone's path to consulting was unconventional. She began her career as a social worker, developing a deep understanding of human systems, community dynamics, and the often invisible barriers that prevent people and institutions from reaching their potential. That foundation informs everything she does. When she shifted into the corporate world, first in internal HR leadership roles and later as an independent consultant, she brought with her a level of human-centered insight that immediately set her apart.
-
-Over the past fifteen years, Simone has led complex change initiatives at organizations undergoing digital transformation, post-merger integration, workforce restructuring, and diversity, equity, and inclusion overhauls. She has a particular expertise in helping organizations move from stated values to lived values — closing the gap between what leadership says the culture is and what employees actually experience day to day.
-
-Her facilitation style is warm, inclusive, and highly participatory. Simone creates conditions where people at every level of an organization feel safe enough to tell the truth — and courageous enough to act on it. She is known for designing large-scale workshops and change journeys that generate genuine momentum rather than cynicism.
-
-Simone holds a master's degree in Organizational Change Management from Pepperdine University and a bachelor's in Sociology from Howard University. She is a certified Change Management Professional (CMP) and holds additional credentials in facilitation design and conflict resolution.
-
-When she's not working with clients, Simone volunteers with a nonprofit that trains young women of color in leadership and entrepreneurship, and she contributes regularly to publications focused on the future of work. She lives in Atlanta with her family and a well-loved garden that she tends to with the same intentionality she brings to her work.`,
+    bio: `Simone Okafor is a change management expert who began her career as a social worker, giving her a uniquely human-centered perspective on organizational dynamics. Over fifteen years, she has led transformation initiatives spanning digital overhauls, post-merger integration, and DEI restructuring. A certified Change Management Professional, Simone is known for creating conditions where people at every level feel safe enough to tell the truth — and courageous enough to act on it.`,
   },
 ];
 
