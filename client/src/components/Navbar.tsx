@@ -27,6 +27,7 @@ export function Navbar() {
     { name: "Home", href: "/" },
     { name: "Services", href: "/services" },
     { name: "About", href: "/about" },
+    { name: "Facilitators", href: "/facilitators" },
     { name: "Contact", href: "/contact" },
   ];
 
