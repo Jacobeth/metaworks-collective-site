@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowRight, Compass, Users, Target, Activity, CheckCircle2, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPngPath from "@assets/ChatGPT_Image_Feb_18,_2026,_11_24_17_PM_1772001655815.png";
+import logoPngPath from "@assets/Logos_(1)_1772169709074.png";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
@@ -55,11 +55,12 @@ export default function Home() {
               Strategic Consulting Partners
             </motion.div>
             {/* Logo + Title row */}
-            <motion.div variants={fadeUp} className="flex items-center gap-6 mb-8">
+            <motion.div variants={fadeUp} className="flex items-center gap-10 mb-8">
               <img
                 src={logoPngPath}
                 alt="metaworks collective logo"
-                className="w-20 h-20 object-contain brightness-0 invert flex-shrink-0"
+                className="w-44 h-44 object-contain flex-shrink-0"
+                style={{ mixBlendMode: "screen" }}
               />
               <h1 className="text-5xl md:text-7xl font-display font-bold leading-[1.08] text-white">
                 Transform your Culture.<br />
