@@ -50,10 +50,10 @@ export function Navbar() {
         transition={{ duration: 0.5, ease: "easeOut" }}
         className="absolute top-full left-0 right-0 flex justify-center pointer-events-none"
       >
-        <div className="w-1/3 flex justify-around items-center pointer-events-auto bg-background/90 backdrop-blur-sm py-3 px-6 rounded-b-2xl shadow-md border-x border-b border-border/50">
+        <div className="w-1/2 flex justify-around items-center pointer-events-auto bg-background/90 backdrop-blur-sm py-4 px-8 rounded-b-2xl shadow-md border-x border-b border-border/50">
           {socialIcons.map((icon, i) => (
             <a key={i} href="#" className="transition-transform hover:scale-110">
-              <img src={icon.src} alt={icon.alt} className="h-6 w-6 object-contain" />
+              <img src={icon.src} alt={icon.alt} className="h-12 w-12 object-contain" />
             </a>
           ))}
         </div>
