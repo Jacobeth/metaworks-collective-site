@@ -1,7 +1,20 @@
 import { Link } from "wouter";
 import logoPngPath from "@assets/ChatGPT_Image_Feb_18,_2026,_11_24_17_PM_1772001655815.png";
+import icon1 from "@assets/1_1772163877197.png";
+import icon2 from "@assets/2_1772163877200.png";
+import icon3 from "@assets/3_1772163877202.png";
+import icon4 from "@assets/4_1772163877203.png";
+import icon5 from "@assets/5_1772163877204.png";
 
 export function Footer() {
+  const socialIcons = [
+    { src: icon1, alt: "LinkedIn" },
+    { src: icon2, alt: "Facebook" },
+    { src: icon3, alt: "YouTube" },
+    { src: icon4, alt: "Pinterest" },
+    { src: icon5, alt: "Instagram" },
+  ];
+
   return (
     <footer className="bg-[#624a41] text-[#fbf6f4] py-16">
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
@@ -43,10 +56,16 @@ export function Footer() {
               <Link href="/contact" className="hover:text-[#c49099] transition-colors">Contact Us</Link>
             </li>
             <li>
-              <a href="#" className="hover:text-[#c49099] transition-colors">LinkedIn</a>
-            </li>
-            <li>
               <a href="mailto:hello@metaworks.com" className="hover:text-[#c49099] transition-colors">hello@metaworks.com</a>
+            </li>
+            <li className="pt-2">
+              <div className="flex gap-4">
+                {socialIcons.map((icon, i) => (
+                  <a key={i} href="#" className="transition-transform hover:scale-110">
+                    <img src={icon.src} alt={icon.alt} className="h-8 w-8 object-contain brightness-0 invert" />
+                  </a>
+                ))}
+              </div>
             </li>
           </ul>
         </div>

@@ -40,25 +40,6 @@ export function Navbar() {
 
   return (
     <div className="fixed top-0 left-0 right-0 z-50">
-      {/* Social Icons - Slides down from behind the menu */}
-      <motion.div
-        initial={{ y: -50, opacity: 0 }}
-        animate={{ 
-          y: isScrolled ? 0 : -50,
-          opacity: isScrolled ? 1 : 0
-        }}
-        transition={{ duration: 0.5, ease: "easeOut" }}
-        className="absolute top-full left-0 right-0 flex justify-center pointer-events-none"
-      >
-        <div className="w-1/2 flex justify-around items-center pointer-events-auto bg-background/90 backdrop-blur-sm py-4 px-8 rounded-b-2xl shadow-md border-x border-b border-border/50">
-          {socialIcons.map((icon, i) => (
-            <a key={i} href="#" className="transition-transform hover:scale-110">
-              <img src={icon.src} alt={icon.alt} className="h-12 w-12 object-contain" />
-            </a>
-          ))}
-        </div>
-      </motion.div>
-
       <header
         className={`relative z-10 transition-all duration-300 ${
           isScrolled ? "glass-nav shadow-sm py-4" : "bg-transparent py-6"
