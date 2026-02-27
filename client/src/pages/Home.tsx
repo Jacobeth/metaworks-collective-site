@@ -59,7 +59,7 @@ export default function Home() {
               <img
                 src={logoPngPath}
                 alt="metaworks collective logo"
-                className="w-44 h-44 object-contain flex-shrink-0"
+                className="w-[500px] h-[500px] object-contain flex-shrink-0"
                 style={{ mixBlendMode: "screen" }}
               />
               <h1 className="text-5xl md:text-7xl font-display font-bold leading-[1.08] text-white">
