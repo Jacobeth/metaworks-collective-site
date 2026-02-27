@@ -26,11 +26,8 @@ export function Navbar() {
   ];
 
   const socialIcons = [
-    { src: "/assets/fb.png", alt: "Facebook" },
-    { src: "/assets/ig.png", alt: "Instagram" },
-    { src: "/assets/yt.png", alt: "YouTube" },
-    { src: "/assets/li.png", alt: "LinkedIn" },
-    { src: "/assets/tt.png", alt: "TikTok" },
+    { src: "/assets/social_new/1.png", alt: "Social Icon 1" },
+    { src: "/assets/social_new/2.png", alt: "Social Icon 2" },
   ];
 
   return (
