@@ -4,6 +4,11 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import logoPngPath from "@assets/ChatGPT_Image_Feb_18,_2026,_11_24_17_PM_1772001655815.png";
+import icon1 from "@assets/1_1772163877197.png";
+import icon2 from "@assets/2_1772163877200.png";
+import icon3 from "@assets/3_1772163877202.png";
+import icon4 from "@assets/4_1772163877203.png";
+import icon5 from "@assets/5_1772163877204.png";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -26,8 +31,11 @@ export function Navbar() {
   ];
 
   const socialIcons = [
-    { src: "/assets/social_new/1.png", alt: "Social Icon 1" },
-    { src: "/assets/social_new/2.png", alt: "Social Icon 2" },
+    { src: icon1, alt: "LinkedIn" },
+    { src: icon2, alt: "Facebook" },
+    { src: icon3, alt: "YouTube" },
+    { src: icon4, alt: "Pinterest" },
+    { src: icon5, alt: "Instagram" },
   ];
 
   return (
