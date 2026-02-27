@@ -40,7 +40,7 @@ export default function Facilitators() {
         </motion.div>
 
         {/* Bios */}
-        <div className="flex flex-col gap-24">
+        <div className="flex flex-col divide-y divide-border">
           {facilitators.map((person, idx) => {
             const isEven = idx % 2 === 0;
             return (
@@ -50,7 +50,7 @@ export default function Facilitators() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.6 }}
-                className={`flex flex-col ${isEven ? "lg:flex-row" : "lg:flex-row-reverse"} gap-12 lg:gap-16 items-stretch`}
+                className={`flex flex-col ${isEven ? "lg:flex-row" : "lg:flex-row-reverse"} gap-12 lg:gap-16 items-stretch py-16`}
               >
                 {/* Image */}
                 <div className="w-full lg:w-[280px] flex-shrink-0">
