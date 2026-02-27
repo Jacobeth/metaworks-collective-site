@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowRight, Compass, Users, Target, Activity, CheckCircle2, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoPngPath from "@assets/ChatGPT_Image_Feb_18,_2026,_11_24_17_PM_1772001655815.png";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
@@ -41,31 +42,31 @@ export default function Home() {
     <div className="min-h-screen bg-background">
 
       {/* ── HERO ── */}
-      <section className="relative min-h-screen flex items-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1800&h=1200&fit=crop"
-            alt="Leadership strategy session"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-[#624a41]/70" />
-        </div>
-        <div className="relative z-10 max-w-7xl mx-auto px-6 pt-32 pb-24">
+      <section className="relative min-h-screen flex items-center bg-[#4a3630]">
+        <div className="max-w-7xl mx-auto px-6 pt-32 pb-24 w-full">
           <motion.div
             initial="hidden"
             animate="show"
             variants={{ show: { transition: { staggerChildren: 0.18 } } }}
             className="max-w-3xl"
           >
-            <motion.div variants={fadeUp} className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 text-white/90 text-sm font-medium mb-8 border border-white/20 backdrop-blur-sm">
+            <motion.div variants={fadeUp} className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 text-white/80 text-sm font-medium mb-10 border border-white/15">
               <span className="w-2 h-2 rounded-full bg-[#c49099]" />
               Strategic Consulting Partners
             </motion.div>
-            <motion.h1 variants={fadeUp} className="text-5xl md:text-7xl font-display font-bold leading-[1.08] mb-8 text-white">
-              Transform your Culture.<br />
-              <span className="text-[#c49099]">Master your Execution.</span>
-            </motion.h1>
-            <motion.p variants={fadeUp} className="text-xl md:text-2xl text-white/80 mb-12 leading-relaxed max-w-2xl">
+            {/* Logo + Title row */}
+            <motion.div variants={fadeUp} className="flex items-center gap-6 mb-8">
+              <img
+                src={logoPngPath}
+                alt="metaworks collective logo"
+                className="w-20 h-20 object-contain brightness-0 invert flex-shrink-0"
+              />
+              <h1 className="text-5xl md:text-7xl font-display font-bold leading-[1.08] text-white">
+                Transform your Culture.<br />
+                <span className="text-[#c49099]">Master your Execution.</span>
+              </h1>
+            </motion.div>
+            <motion.p variants={fadeUp} className="text-xl md:text-2xl text-white/70 mb-12 leading-relaxed max-w-2xl">
               We partner with forward-thinking leaders to reset organizational culture and build execution systems that drive measurable, lasting impact.
             </motion.p>
             <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4">
@@ -75,7 +76,7 @@ export default function Home() {
                 </Button>
               </Link>
               <Link href="/services">
-                <Button variant="outline" className="w-full sm:w-auto bg-transparent border-white/40 hover:border-white text-white hover:bg-white/10 px-10 py-6 rounded-full text-lg transition-all">
+                <Button variant="outline" className="w-full sm:w-auto bg-transparent border-white/30 hover:border-white text-white hover:bg-white/10 px-10 py-6 rounded-full text-lg transition-all">
                   Explore Services
                 </Button>
               </Link>
@@ -87,13 +88,13 @@ export default function Home() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.5 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-white/50 text-xs tracking-widest uppercase"
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/40 text-xs tracking-widest uppercase"
         >
           <span>Scroll</span>
           <motion.div
             animate={{ y: [0, 8, 0] }}
             transition={{ repeat: Infinity, duration: 1.6 }}
-            className="w-px h-10 bg-white/30"
+            className="w-px h-10 bg-white/25"
           />
         </motion.div>
       </section>
